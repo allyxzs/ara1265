@@ -1,0 +1,22 @@
+{
+  "teams": [
+    {
+      "name": "Platform",
+      "members": 6,
+      "capacityH": 240,
+      "allocatedH": 262,
+      "shiftsCovered": 14,
+      "shiftsNeeded": 14,
+      "onCall": 2
+    },
+    {
+      "name": "Design",
+      "members": 3,
+      "capacityH": 120,
+      "allocatedH": 84,
+      "shiftsCovered": 5,
+      "shiftsNeeded": 5,
+      "onCall": 0
+    }
+  ]
+}
